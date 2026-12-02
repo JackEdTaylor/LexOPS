@@ -27,10 +27,10 @@ LexOPS is an R package for selecting matched stimuli for factorial design experi
 
 ## Installation
 
-LexOPS can be installed as an R package with:
+LexOPS can be installed as an R package from CRAN:
 
 ```{r, eval=FALSE}
-pak::pkg_install("JackEdTaylor/LexOPS@*release")
+install.packages("LexOPS")
 ```
 
 ## How to Use

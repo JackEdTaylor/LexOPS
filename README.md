@@ -21,10 +21,10 @@ psycholinguistics studies in English (`lexops`).
 
 ## Installation
 
-LexOPS can be installed as an R package with:
+LexOPS can be installed as an R package from CRAN:
 
 ``` r
-pak::pkg_install("JackEdTaylor/LexOPS@*release")
+install.packages("LexOPS")
 ```
 
 ## How to Use
